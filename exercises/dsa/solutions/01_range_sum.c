@@ -19,6 +19,7 @@ static long long range_sum(const long long prefix[], int left, int right) {
 }
 
 /* 查询包含左右两个端点 */
+/* 再加上一行注释 */
 int main(void) {
     int n, q;
     if (scanf("%d %d", &n, &q) != 2 || n < 1 || n > MAX_VALUES ||
