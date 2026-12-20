@@ -7,19 +7,21 @@ static long long prefix[MAX_VALUES + 1];
 
 /* prefix[i] is the sum of the first i elements. */
 static void build_prefix(const int values[], int n, long long prefix[]) {
-    prefix[0] = 0;
-    for (int i = 1; i <= n; ++i) {
-        prefix[i] = prefix[i - 1] + values[i - 1];
-    }
+    /* TODO: 从左到右填出 prefix[0] 到 prefix[n]。 */
+    (void)values;
+    (void)n;
+    (void)prefix;
 }
 
 /* The query uses 1-based inclusive endpoints. */
 static long long range_sum(const long long prefix[], int left, int right) {
-    return prefix[right] - prefix[left - 1];
+    /* TODO: 用两个前缀和在 O(1) 时间内回答查询。 */
+    (void)prefix;
+    (void)left;
+    (void)right;
+    return 0;
 }
 
-/* 查询包含左右两个端点 */
-/* 再加上一行注释 */
 int main(void) {
     int n, q;
     if (scanf("%d %d", &n, &q) != 2 || n < 1 || n > MAX_VALUES ||
